@@ -1,1 +1,1 @@
-Welcome to the Qsafe wiki!
+## Welcome to the **`Qsafe`** wiki!
